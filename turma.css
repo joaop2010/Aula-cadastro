@@ -312,3 +312,85 @@ icon-btn:hover{
     font-size: 0.85rem;
     color: var(--text-muted);
 }
+
+.field input,
+.field select
+{
+    font: inherit;
+    color: var(--text);
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+    outline: none;
+}
+.field input:focus,
+.field select:focus{
+    border-color: var(--primary);
+    background: var(--surface);
+}
+
+.field-checkbox .checkbox-row{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--bg);
+}
+
+.checkbox-row-label{
+    font-weight: 600;
+    color: var(--text);
+    font-size: 0.9rem;
+}
+.checkbox-row input[type="checkbox"]{
+    width: 18px;
+    height: 18px;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.modal-actions{
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-danger{
+    flex: 1;
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: none;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-primary{
+    background: var(--bg);
+    color: #fff;
+    /* border: 1px solid var(--border); */
+}
+.btn-primary:hover{
+    background: var(--primary-dark);
+}
+.btn-secondary{
+    background: var(--bg);
+    color: var(--text);
+    border: 1px solid var(--border);
+}
+.btn-secondary:hover{
+    background: #e9eaf2;
+}
+
+.btn-danger{
+    background: var(--danger);
+    color: #fff;
+}
+.btn-danger:hover{
+    background: var(--danger-dark);
+}
